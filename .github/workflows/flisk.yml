@@ -1,0 +1,19 @@
+name: flisk
+on:
+  push:
+    branches: [flisk-pages]
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  page:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: flisk-sh/pages@v1
+        id: pages
+        with:
+          path: pages/t3
+          command: publish
+          slug: office-pool-240m
+      - run: echo "${{ steps.pages.outputs.url }}"
