@@ -11,9 +11,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: flisk-sh/pages@v1
-        id: pages
         with:
-          path: pages/t3
+          path: pages/u1
           command: publish
-          slug: office-pool-240m
-      - run: echo "${{ steps.pages.outputs.url }}"
+          slug: powerball-400m-annuity-vs-cash
+      - uses: flisk-sh/pages@v1
+        with:
+          path: pages/u3
+          command: publish
+          slug: mega-millions-300m-annuity-schedule
