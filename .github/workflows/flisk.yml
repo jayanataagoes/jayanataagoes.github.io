@@ -12,11 +12,16 @@ jobs:
       - uses: actions/checkout@v4
       - uses: flisk-sh/pages@v1
         with:
-          path: pages/u1
+          path: pages/e1
           command: publish
-          slug: powerball-400m-annuity-vs-cash
+          slug: two-car-garage-epoxy-gallon-walkthrough
       - uses: flisk-sh/pages@v1
         with:
-          path: pages/u3
+          path: pages/e2
           command: publish
-          slug: mega-millions-300m-annuity-schedule
+          slug: epoxy-floor-worth-it-300-sq-ft-shop
+      - uses: flisk-sh/pages@v1
+        with:
+          path: pages/e3
+          command: publish
+          slug: epoxy-kit-size-table-top-example
