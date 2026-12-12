@@ -12,16 +12,16 @@ jobs:
       - uses: actions/checkout@v4
       - uses: flisk-sh/pages@v1
         with:
-          path: pages/e1
+          path: pages/q1
           command: publish
-          slug: two-car-garage-epoxy-gallon-walkthrough
+          slug: ed-levin-lexington-reservoir-county-park-guide
       - uses: flisk-sh/pages@v1
         with:
-          path: pages/e2
+          path: pages/q2
           command: publish
-          slug: epoxy-floor-worth-it-300-sq-ft-shop
+          slug: garin-dry-creek-pioneer-hayward-hills
       - uses: flisk-sh/pages@v1
         with:
-          path: pages/e3
+          path: pages/q3
           command: publish
-          slug: epoxy-kit-size-table-top-example
+          slug: collier-park-penasquitos-canyon-san-diego
